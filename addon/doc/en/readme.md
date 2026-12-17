@@ -1,0 +1,22 @@
+# Autocall Voice Evacuation TTS
+
+Version 0.1.0, by Johnathon Wilcox.
+
+Separate NVDA add-on for Autocall voice evacuation only, filtered from
+playlist https://youtube.com/playlist?list=PLhScs1BKwr93dUMBfyfpmjp3mqQUsgobk
+Sample from test 54, Autocall Voice Evac - Federal Signal Speaker/Strobes (https://youtu.be/AEmCW1j6omY), system voice only about 7:20-7:35.
+Automated Autocall voice-evacuation message only; no presenter.
+
+- **NVDA+Alt+A** — Autocall
+- **NVDA+Alt+0** — stop
+
+Goal synthesizer Ctrl+Insert+S, voice only no fallback. Prototype sample
+player, not a full synthesizer yet, never a real alarm. Not tested in NVDA
+on Windows yet.
+
+## Credits
+Built with Muse from Meta (Angie), working with Johnathon Wilcox. Copilot not used as of 0.1.0.
+
+## AI disclosure for NV Access review
+
+Built with Muse from Meta (Angie), working with Johnathon Wilcox. GitHub collaboration has been requested; GitHub Copilot had not been used as of this version. This disclosure is included so NV Access can verify how the add-on was created before release.
